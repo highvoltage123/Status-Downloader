@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Status Saver</string>
+    <string name="change_folder">Change Folder</string>
+    <string name="empty_hint_photos">No photo statuses found yet.\n\nOpen WhatsApp and view a few contacts\' photo statuses so they get cached, then tap \"Change Folder\" and select the WhatsApp .Statuses folder.</string>
+    <string name="empty_hint_videos">No video statuses found yet.\n\nOpen WhatsApp and view a few contacts\' video statuses so they get cached, then tap \"Change Folder\" and select the WhatsApp .Statuses folder.</string>
+    <string name="pick_statuses_hint">Select the WhatsApp \".Statuses\" folder, usually under Android/media/com.whatsapp/WhatsApp/.Shared or WhatsApp/Media/.Statuses</string>
+    <string name="status_thumbnail">Status thumbnail</string>
+    <string name="video_indicator">Video</string>
+    <string name="status_preview">Status preview</string>
+    <string name="save">Save</string>
+    <string name="share">Share</string>
+    <string name="saved_success">Saved to gallery</string>
+    <string name="saved_failed">Failed to save</string>
+    <string name="share_via">Share status via</string>
+    <string name="selected_indicator">Selected</string>
+    <string name="cancel">Cancel</string>
+    <string name="save_selected">Save Selected</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="saved_count">Saved %1$d of %2$d</string>
+    <string name="select_all">Select All</string>
+    <string name="tab_photos">Photos</string>
+    <string name="tab_videos">Videos</string>
+    <string name="deleted_messages">Messages</string>
+    <string name="deleted_messages_title">Deleted Messages Log</string>
+    <string name="notification_access_explainer">To capture messages that get deleted before you see them, this app needs Notification Access so it can log incoming WhatsApp notifications on this device. Nothing is uploaded anywhere — it all stays in a local log you control.</string>
+    <string name="enable_notification_access">Enable Notification Access</string>
+    <string name="no_captured_messages">No messages captured yet.\n\nOnce Notification Access is enabled, incoming WhatsApp messages will be logged here automatically — including ones that get deleted before you open the chat.</string>
+    <string name="clear_log">Clear Log</string>
+    <string name="clear_log_confirm">This will permanently delete all captured messages from this device. This can\'t be undone.</string>
+    <string name="message_count">%1$d msgs</string>
+    <string name="clear_chat">Clear</string>
+    <string name="clear_chat_confirm">This will permanently delete all captured messages for this chat. This can\'t be undone.</string>
+</resources>

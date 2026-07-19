@@ -1,0 +1,7 @@
+<resources>
+    <color name="launcher_background_start">#26A69A</color>
+    <color name="launcher_background_end">#00695C</color>
+    <color name="brand_primary">#00897B</color>
+    <color name="brand_primary_dark">#00695C</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+</resources>
